@@ -1,6 +1,6 @@
 # URGen: Uncertainty-guided Retrieval-augmented Generation for Guideline-Grounded Medical Question Answering
 
-[Data](#data) · [Model Access](#model-access)
+[Paper](https://aclanthology.org/2026.findings-emnlp.184/) · [Data](#data) · [Model Access](#model-access) · [Citation](#citation)
 
 ![URGen overview: multi-temperature retrieval, adaptive retrieval depth, answer aggregation, and uncertainty estimation](URGen_main_figure.png)
 
@@ -22,3 +22,21 @@ URGen runs at inference time with frozen model weights. Get the backbones from t
 | Llama 3.1 8B Instruct | [meta-llama/Llama-3.1-8B-Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) | Sign in and complete the access form |
 | Mistral 7B Instruct v0.3 | [mistralai/Mistral-7B-Instruct-v0.3](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3) | Direct download |
 | Meditron 7B | [epfl-llm/meditron-7b](https://huggingface.co/epfl-llm/meditron-7b) | Sign in and accept the access conditions |
+
+## Citation
+
+If you use URGen or the TED/GD benchmark data, please cite the [Findings of EMNLP 2026 paper](https://aclanthology.org/2026.findings-emnlp.184/).
+
+```bibtex
+@inproceedings{hoi-etal-2026-urgen,
+  title     = {{URGen}: Uncertainty-guided Retrieval-augmented Generation for Guideline-Grounded Medical Question Answering},
+  author    = {Hoi, Mengieong and Zhao, Chen and Lei, Chaoyu and Zhou, Huifang and Zheng, Zhedong},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
+  year      = {2026},
+  month     = oct,
+  pages     = {3918--3936},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/2026.findings-emnlp.184},
+  url       = {https://aclanthology.org/2026.findings-emnlp.184/}
+}
+```

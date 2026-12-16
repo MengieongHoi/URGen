@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use URGen or the TED/GD benchmark data, please cite the following paper."
+title: "URGen TED and GD Benchmark Data"
+type: dataset
+authors:
+  - family-names: Hoi
+    given-names: Mengieong
+  - family-names: Zhao
+    given-names: Chen
+  - family-names: Lei
+    given-names: Chaoyu
+  - family-names: Zhou
+    given-names: Huifang
+  - family-names: Zheng
+    given-names: Zhedong
+repository-code: https://github.com/MengieongHoi/URGen
+preferred-citation:
+  type: conference-paper
+  title: "URGen: Uncertainty-guided Retrieval-augmented Generation for Guideline-Grounded Medical Question Answering"
+  authors:
+    - family-names: Hoi
+      given-names: Mengieong
+    - family-names: Zhao
+      given-names: Chen
+    - family-names: Lei
+      given-names: Chaoyu
+    - family-names: Zhou
+      given-names: Huifang
+    - family-names: Zheng
+      given-names: Zhedong
+  collection-title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  year: 2026
+  month: 10
+  start: 3918
+  end: 3936
+  doi: 10.18653/2026.findings-emnlp.184
+  url: https://aclanthology.org/2026.findings-emnlp.184/
