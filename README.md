@@ -32,8 +32,6 @@ python -m pip install -r requirements.txt
 python run.py --seed 0 --out runs/llama
 ```
 
-Predictions and `metrics.json` are saved in `runs/llama/`.
-
 ## Citation
 
 If you use URGen or the TED/GD benchmark data, please cite the [Findings of EMNLP 2026 paper](https://aclanthology.org/2026.findings-emnlp.184/).
